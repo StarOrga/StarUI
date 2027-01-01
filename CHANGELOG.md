@@ -3,6 +3,13 @@
 All notable changes to `@starorga/star-ui`. Each version is a git tag that
 consumers pin: `github:StarOrga/StarUI#vX.Y.Z`.
 
+## [Unreleased]
+
+### Added
+- `docs/DESIGN-RULES.md` section 8 "Wide windows": every surface supports ultrawide
+  monitors and one window over several monitors; catalog entry `core.wide-windows`
+  (experimental). Documentation only, no `lib/` or `dist/` change.
+
 ## [0.3.0] — 2026-11-22
 
 Design-system layers, catalog and rules (concept "Design-System Angleichung",
